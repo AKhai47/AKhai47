@@ -16,7 +16,8 @@ Hello! 👋 I'm Anthony Khaimov, a cybersecurity student, working in industry, p
 ##  Experience & Projects
 
 **AI Agent Environment**
-A company of 23 Claude agents with a CEO, department heads and testers that plans, delegates and fact-checks its own work, with a live 3D office that shows what every agent is doing.
+A company of 23 Claude agents with a CEO, department heads and testers that plans, delegates and fact-checks its own work, with live 3D office.
+
 [🔗 GitHub Repo](https://github.com/AKhai47/agent-office)
 
 
