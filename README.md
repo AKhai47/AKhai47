@@ -1,5 +1,5 @@
 #  Anthony Khaimov   
-Cybersecurity Student | AI & Blockchain Security | Cloud Labs  
+Cybersecurity Student & Engineer | AI & Blockchain Security  
 
 Hello! 👋 I'm Anthony Khaimov, a cybersecurity student, working in industry, passionate about AI-driven defense systems, blockchain security, and  simulations. I build cloud-native security environments and smart automation tools to explore real-world threats and innovative defenses.
 ---
