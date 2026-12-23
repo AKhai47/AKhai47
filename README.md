@@ -17,9 +17,7 @@ Hello! 👋 I'm Anthony Khaimov, a cybersecurity student, working in industry, p
 
 **AI Agent Environment**
 A company of 23 Claude agents with a CEO, department heads and testers that plans, delegates and fact-checks its own work, with live 3D office.
-
 [🔗 GitHub Repo](https://github.com/AKhai47/agent-office)
-
 
 **Cybersecurity Homelab (Azure & Sentinel)**  
 Built an end-to-end simulation of brute-force attacks using VMs, NSGs, KQL queries, and a live threat map dashboard in Azure Sentinel.  
