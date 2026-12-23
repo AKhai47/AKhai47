@@ -1,7 +1,7 @@
 #  Anthony Khaimov   
 Cybersecurity Student | AI & Blockchain Security | Cloud Labs  
 
-Hello! 👋 I'm Anthony Khaimov, a cybersecurity student passionate about AI-driven defense systems, blockchain security, and  simulations. I build cloud-native security environments and smart automation tools to explore real-world threats and innovative defenses.
+Hello! 👋 I'm Anthony Khaimov, a cybersecurity student, working in industry, passionate about AI-driven defense systems, blockchain security, and  simulations. I build cloud-native security environments and smart automation tools to explore real-world threats and innovative defenses.
 ---
 
 ##  About Me
@@ -14,6 +14,11 @@ Hello! 👋 I'm Anthony Khaimov, a cybersecurity student passionate about AI-dri
 ---
 
 ##  Experience & Projects
+
+**AI Agent Environment**
+A company of 23 Claude agents with a CEO, department heads and testers that plans, delegates and fact-checks its own work, with a live 3D office that shows what every agent is doing.
+[🔗 GitHub Repo](https://github.com/AKhai47/agent-office)
+
 
 **Cybersecurity Homelab (Azure & Sentinel)**  
 Built an end-to-end simulation of brute-force attacks using VMs, NSGs, KQL queries, and a live threat map dashboard in Azure Sentinel.  
@@ -38,24 +43,21 @@ Deployed and monitored a testnet validator node on Solana, integrating real-time
 
 ##  Education
 
-**B.S. Cybersecurity** – Weber State University (Expected 2027)  
+**B.S. Cybersecurity & Network Mgmt** – Weber State University (Expected 2027)  
 **A.S. Cybersecurity** – Nassau Community College (2025)  
-**Certifications:** (e.g. CompTIA Security+ *(pursuing)*)
+**Certifications:** (e.g. CompTIA Security+)
 
 ---
 
 ##  Featured Projects
 
 ###  Azure Honeypot & Threat Map  
-Visualize attacks in real-time with KQL dashboards and SIEM automation.  
 [🔗 View Project](https://github.com/AKhai47/azure-honeypot-siem)
 
 ###  Solana Validator Security Lab  
-Simulate validator node ops and attack vectors for blockchain security research.  
 [🔗 View Project](https://github.com/AKhai47/Solana-Validator-Security-Project)
 ###  AI + Cybersecurity Agents  
-Prototype AI agents for SOC workflows and phishing defense.  
-[🔗 Coming Soon]
+[🔗 View Project](https://github.com/AKhai47/agent-office)
 
 ---
 ## Side Projects
